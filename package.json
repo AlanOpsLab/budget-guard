@@ -1,0 +1,36 @@
+{
+  "name": "budget-guard",
+  "version": "0.1.0",
+  "description": "Gateway middleware: per-model/agent daily request throttling (best-effort), deny rules with quiet hours, message-count guards. 每日请求节流与规则守卫",
+  "type": "module",
+  "magpie": {
+    "name": "Budget Guard",
+    "summary": {
+      "en": "Daily request caps per model or agent, deny rules with quiet hours, and message-count guards, enforced at the gateway",
+      "zh": "按模型/代理设每日请求上限、带静默时段的拒绝规则和消息数守卫，在网关层拦截"
+    },
+    "middleware": "./budget-guard.middleware.js",
+    "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTBiOTgxIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4KICA8Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSI5Ii8+CiAgPHBhdGggZD0iTTEyIDd2NWwzLjUgMiIvPgogIDxwYXRoIGQ9Ik0xMiAzdjJNMjEgMTJoLTJNMyAxMmgyIi8+Cjwvc3ZnPgo=",
+    "options": {
+      "daily": {
+        "*": 500
+      },
+      "maxMessages": 400
+    }
+  },
+  "keywords": [
+    "magpie",
+    "magpie-plugin",
+    "middleware",
+    "budget",
+    "quota"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AlanOpsLab/budget-guard.git"
+  },
+  "engines": {
+    "magpie": ">=0.1.1340"
+  }
+}
